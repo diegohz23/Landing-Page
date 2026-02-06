@@ -1,8 +1,10 @@
+import { Header } from "./components/header"
+
 function App() {
    return (
-    <>
-     <h1>CodingTube</h1>
-    </>
+    <main className= 'border border-Whit w-[375px] m-auto'>
+     <Header/>
+    </main>
   )
 }
 
