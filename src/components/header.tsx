@@ -1,20 +1,19 @@
 export const Header = () => {
     return (
-        <header>
+        <header className='flex justify-between'>
             <a href="/">
-                <img src="/public/images/logo.svg" alt="Logo" />
+                <img className='w20' src="/public/images/logo.svg" alt="Logo" />
             </a>
-
-            <nav>
-                <ul>
+             <nav>
+                <ul className='flex gap-6'>
                     <li>
-                       <a href="#">Features</a>
+                       <a className='hover:text-Teal-200-' href="#">Features</a>
                     </li>
                     <li>
-                      <a href="#">Team</a>
+                      <a className='hover:text-Teal-200-' href="#">Team</a>
                     </li>
                     <li>
-                    <a href="#">Sign in</a>
+                    <a  className='hover:text-Teal-200-'   href="#">Sign in</a>
                     </li>
                 </ul>
             </nav>
